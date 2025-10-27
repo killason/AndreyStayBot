@@ -1,0 +1,38 @@
+# --- Core bot ---
+pyTelegramBotAPI>=4.17.0
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+httpx>=0.27.0
+apscheduler>=3.10.4
+loguru>=0.7.2
+orjson>=3.10.0
+pydantic-settings>=2.10.1
+
+# --- ORM / DB ---
+peewee>=3.17.0
+
+# --- Links / Redirect (внешний сокращатель или свой сервис) ---
+# если используете Bitly или другой API-сокращатель — хватит httpx из core
+# для собственного редиректа (FastAPI) раскомментируйте две строки ниже:
+# fastapi>=0.111.0
+# uvicorn[standard]>=0.30.0
+
+# --- AI: провайдеры (выбирается через .env) ---
+# Groq (Llama 3.x)
+groq>=0.11.0
+# OpenAI (на будущее/резерв)
+openai>=1.30.0
+
+# --- AI: локальная тональность (RU) ---
+transformers>=4.41.0
+tokenizers>=0.15.2
+torch>=2.2.0       # CPU-версия, для инференса через transformers
+pyyaml>=6.0.1
+
+# --- NLP утилиты ---
+#langdetect>=1.0.9
+pyyaml>=6.0.1
+
+# --- Тесты ---
+pytest>=8.2.0
+pytest-asyncio>=0.23.6
